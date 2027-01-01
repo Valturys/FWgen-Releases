@@ -1,7 +1,23 @@
 # FWgen
 
-FWgen is a free Fabric mod for Minecraft Java Edition by Valtury of Beeilds Collective. Shape mountains, carve river valleys and lay out trails for your next build.
+FWgen is a free world editor for **Minecraft Java Edition** by Valtury of Beeilds Collective. Shape mountains, draw rivers and trails, and grow forests with your own trees. Preview the terrain in 3D before saving your world.
 
-**[Download FWgen on Beeilds](https://beeilds.com/fwgen/)**
+**[Download FWgen on Beeilds](https://beeilds.com/fwgen/)** · [Join the Beeilds Discord](https://discord.gg/94DVB54BzC)
 
-Choose your Minecraft version to get the matching `.jar` file. Each release here includes the official builds for the Minecraft versions it supports.
+## Install FWgen 1.0
+
+Choose **one file** for your mod loader. Both files support all the Minecraft versions listed below.
+
+| Loader | File | Requirements |
+| --- | --- | --- |
+| Fabric | `FWgen-1.0-fabric.jar` | Fabric Loader 0.18.4 or newer and Fabric API for your Minecraft version |
+| NeoForge | `FWgen-1.0-neoforge.jar` | NeoForge for your Minecraft version |
+
+1. Close Minecraft and remove any older FWgen JAR from your profile’s `mods` folder.
+2. Place the downloaded JAR in the same folder.
+3. Launch that profile, open **Singleplayer** and select **Create FWgen World**.
+
+## Supported Minecraft versions
+
+- **1.21** — 1.21.5 through 1.21.11
+- **26** — 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1
