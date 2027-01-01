@@ -2,7 +2,7 @@
 
 FWgen is a free world editor for **Minecraft Java Edition** by Valtury of Beeilds Collective. Shape mountains, draw rivers and trails, and grow forests with your own trees. Preview the terrain in 3D before saving your world.
 
-**[Download FWgen on Beeilds](https://beeilds.com/fwgen/)** · [Join the Beeilds Discord](https://discord.gg/94DVB54BzC)
+**[Download FWgen](https://beeilds.com/fwgen/)** · [beeilds.com](https://beeilds.com/) · [Discord](https://discord.gg/94DVB54BzC) · [YouTube](https://www.youtube.com/@iValtury/featured)
 
 ## Install FWgen 1.0
 
