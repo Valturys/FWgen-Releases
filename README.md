@@ -10,7 +10,7 @@ Choose **one file** for your mod loader. Both files support all the Minecraft ve
 
 | Loader | File | Requirements |
 | --- | --- | --- |
-| Fabric | `FWgen-1.0-fabric.jar` | Fabric Loader 0.18.4 or newer and Fabric API for your Minecraft version |
+| Fabric | `FWgen-1.0-fabric.jar` | Fabric Loader (see below) and Fabric API for your Minecraft version |
 | NeoForge | `FWgen-1.0-neoforge.jar` | NeoForge for your Minecraft version |
 
 1. Close Minecraft and remove any older FWgen JAR from your profile’s `mods` folder.
@@ -19,5 +19,9 @@ Choose **one file** for your mod loader. Both files support all the Minecraft ve
 
 ## Supported Minecraft versions
 
-- **1.21** — 1.21.5 through 1.21.11
-- **26** — 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1
+| Minecraft Java Edition | Minimum Fabric Loader |
+| --- | --- |
+| 1.21.5 through 1.21.11 | 0.18.4 |
+| 26.1, 26.1.1, 26.1.2, 26.2 | 0.18.4 |
+| 26.3 | 0.19.3 |
+| 26.4, 26.4.1 | 0.20.0 |
